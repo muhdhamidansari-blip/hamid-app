@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/hamid-app/static/css/main.f916e6cd.css",
+    "main.js": "/hamid-app/static/js/main.10f21e8f.js",
+    "index.html": "/hamid-app/index.html",
+    "main.f916e6cd.css.map": "/hamid-app/static/css/main.f916e6cd.css.map",
+    "main.10f21e8f.js.map": "/hamid-app/static/js/main.10f21e8f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f916e6cd.css",
+    "static/js/main.10f21e8f.js"
+  ]
+}
